@@ -1,0 +1,205 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Kavitha Lighting & Decorations - Wedding, stage, event decoration, lighting and sound system rental in Bapatla.">
+<title>Kavitha Lighting & Decorations | Bapatla</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+:root{--gold:#d6b36b;--bg:#090909;--panel:#171717}
+body{background:var(--bg);color:white;font-family:Poppins,sans-serif}
+a{text-decoration:none;color:inherit}
+.container{width:90%;max-width:1150px;margin:auto}
+header{position:sticky;top:0;background:#090909;z-index:10;border-bottom:1px solid #44351d}
+nav{height:76px;display:flex;align-items:center;justify-content:space-between}
+.logo{font:700 27px 'Cormorant Garamond';color:var(--gold)}
+.logo small{display:block;font:10px Poppins;letter-spacing:3px;color:white}
+.links{display:flex;gap:22px}
+.links a{font-size:13px}
+.links a:hover{color:var(--gold)}
+.menu{display:none;background:none;color:var(--gold);border:1px solid var(--gold);padding:7px 12px}
+.hero{min-height:620px;display:flex;align-items:center;background:linear-gradient(90deg,#000e,#0005),url('https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=1800&q=85') center/cover}
+.hero-content{padding:80px 0}
+.tag{color:var(--gold);font-size:12px;letter-spacing:4px}
+h1{font:700 clamp(48px,8vw,85px)/1.08 'Cormorant Garamond';margin:22px 0}
+.gold{color:var(--gold)}
+.hero p{max-width:580px;color:#ddd;margin-bottom:28px}
+.btn{display:inline-block;padding:13px 23px;background:var(--gold);color:#111;margin:5px;font-size:13px;font-weight:600;border:1px solid var(--gold)}
+.btn:hover{background:transparent;color:var(--gold)}
+.outline{background:transparent;color:var(--gold)}
+section{padding:80px 0}
+.heading{text-align:center;margin-bottom:40px}
+.heading h2{font:600 clamp(35px,5vw,50px) 'Cormorant Garamond';color:var(--gold)}
+.heading p{color:#aaa;margin-top:8px;font-size:14px}
+.intro{text-align:center;max-width:800px;margin:auto;color:#bbb}
+.dark{background:#101010}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:var(--panel);border:1px solid #39301e;overflow:hidden;transition:.3s}
+.card:hover{transform:translateY(-5px);border-color:var(--gold)}
+.card img{width:100%;height:220px;object-fit:cover;display:block}
+.card-info{padding:20px}
+.card h3{color:var(--gold);margin-bottom:8px}
+.card p{font-size:13px;color:#aaa}
+.sound{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
+.sound img{width:100%;height:380px;object-fit:cover}
+.sound h2{font:600 45px 'Cormorant Garamond';color:var(--gold);margin:12px 0}
+.sound p,.sound li{color:#bbb;font-size:14px;margin:12px 0}
+.sound ul{padding-left:20px}
+.gallery img{height:250px}
+.cta{text-align:center;background:linear-gradient(#000c,#000d),url('https://images.unsplash.com/photo-1507504031003-b417219a0fde?auto=format&fit=crop&w=1500&q=85') center/cover}
+.cta h2{font:600 48px 'Cormorant Garamond';color:var(--gold)}
+.cta p{margin:15px;color:#ddd}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:25px}
+.contact-card{padding:30px;background:var(--panel);border:1px solid #44351d}
+.contact-card h3{font:600 30px 'Cormorant Garamond';color:var(--gold)}
+.contact-card p{color:#bbb;margin:14px 0}
+.contact-card a:not(.btn){color:var(--gold)}
+footer{text-align:center;padding:30px;background:#050505;color:#aaa;font-size:12px}
+footer strong{color:var(--gold)}
+.wa{position:fixed;right:18px;bottom:20px;background:#20c968;color:white;padding:13px 18px;border-radius:30px;z-index:20;font-size:13px}
+@media(max-width:750px){
+.menu{display:block}
+.links{display:none;position:absolute;top:76px;left:0;width:100%;background:#080808;padding:25px;flex-direction:column;text-align:center}
+.links.show{display:flex}
+.grid{grid-template-columns:repeat(2,1fr)}
+.sound{grid-template-columns:1fr}
+.contact{grid-template-columns:1fr}
+}
+@media(max-width:500px){
+.grid{grid-template-columns:1fr}
+.hero{min-height:550px}
+.gallery img{height:230px}
+}
+</style>
+</head>
+<body>
+<header>
+<nav class="container">
+<a href="#home" class="logo">KAVITHA<small>LIGHTING & DECORATIONS</small></a>
+<button class="menu" onclick="document.querySelector('.links').classList.toggle('show')">☰</button>
+<div class="links">
+<a href="#home">Home</a><a href="#services">Services</a><a href="#sound">Sound System</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
+</div>
+</nav>
+</header>
+
+<section class="hero" id="home">
+<div class="container hero-content">
+<div class="tag">BAPATLA • ANDHRA PRADESH</div>
+<h1>Make Every<br><span class="gold">Celebration</span><br>Beautiful.</h1>
+<p>We make your special occasions unforgettable with beautiful decorations, attractive lighting and powerful sound systems.</p>
+<a class="btn" href="#services">EXPLORE SERVICES</a>
+<a class="btn outline" href="https://wa.me/919553628096?text=Hello%2C%20I%20want%20event%20booking%20details.">BOOK NOW</a>
+</div>
+</section>
+
+<section>
+<div class="container intro">
+<div class="tag">WELCOME TO KAVITHA</div>
+<div class="heading"><h2>Creating Beautiful Memories</h2></div>
+<p>Complete event decoration, lighting and sound system rental services in Bapatla and surrounding areas. We help make every celebration special.</p>
+</div>
+</section>
+
+<section class="dark" id="services">
+<div class="container">
+<div class="heading"><div class="tag">WHAT WE OFFER</div><h2>Our Event Services</h2><p>One destination for all your celebrations.</p></div>
+<div class="grid">
+<div class="card"><img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=700&q=80" alt="Wedding decoration"><div class="card-info"><h3>Wedding Decorations</h3><p>Beautiful wedding stages, floral arrangements and lighting.</p></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=700&q=80" alt="Engagement"><div class="card-info"><h3>Engagement & Reception</h3><p>Elegant backdrops and attractive couple stages.</p></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=700&q=80" alt="Birthday"><div class="card-info"><h3>Birthday Parties</h3><p>Balloon decoration and colorful birthday stages.</p></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=700&q=80" alt="Baby shower"><div class="card-info"><h3>Seemantham</h3><p>Traditional baby shower and family function decoration.</p></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=700&q=80" alt="Lighting"><div class="card-info"><h3>Stage & Lighting</h3><p>LED lighting, decorative lights and stage arrangements.</p></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=700&q=80" alt="Events"><div class="card-info"><h3>All Other Events</h3><p>Anniversaries, housewarming and cultural functions.</p></div></div>
+</div>
+</div>
+</section>
+
+<section id="sound">
+<div class="container sound">
+<img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=1000&q=85" alt="DJ sound system">
+<div>
+<div class="tag">SOUND & ENTERTAINMENT</div>
+<h2>Sound Systems & DJ</h2>
+<p>Make your celebration energetic with our sound system rental services. Contact us for equipment availability and event requirements.</p>
+<ul>
+<li>Professional speaker systems</li>
+<li>DJ sound arrangements</li>
+<li>Microphones and audio equipment</li>
+<li>Stage and party lighting</li>
+<li>Sound for functions and celebrations</li>
+</ul>
+<a class="btn" href="https://wa.me/919553628096?text=Hello%2C%20I%20need%20sound%20system%20rental.">SOUND SYSTEM ENQUIRY</a>
+</div>
+</div>
+</section>
+
+<section class="dark gallery" id="gallery">
+<div class="container">
+<div class="heading"><div class="tag">OUR INSPIRATION</div><h2>Decoration Gallery</h2><p>Ideas for your special occasions.</p></div>
+<div class="grid">
+<img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=700&q=80" alt="Wedding stage">
+<img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=700&q=80" alt="Wedding decoration">
+<img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=700&q=80" alt="Event lighting">
+<img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=700&q=80" alt="Birthday party">
+<img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=700&q=80" alt="DJ event">
+<img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=700&q=80" alt="Celebration">
+</div>
+<p style="text-align:center;color:#aaa;font-size:12px;margin-top:18px">Sample inspiration photos. Replace with your own event photographs.</p>
+</div>
+</section>
+
+<section>
+<div class="container">
+<div class="heading"><div class="tag">WHY CHOOSE US</div><h2>Our Promise</h2></div>
+<div class="grid">
+<div class="card card-info"><h3>✦ Creative Designs</h3><p>Beautiful decoration ideas.</p></div>
+<div class="card card-info"><h3>♛ Premium Look</h3><p>Elegant lighting and stage design.</p></div>
+<div class="card card-info"><h3>♫ Sound Systems</h3><p>Sound equipment rental.</p></div>
+</div>
+</div>
+</section>
+
+<section class="cta">
+<div class="container">
+<div class="tag">LET'S CELEBRATE TOGETHER</div>
+<h2>Your Event, Our Creativity.</h2>
+<p>Tell us about your event. We are ready to help.</p>
+<a class="btn" href="https://wa.me/919553628096?text=Hello%2C%20I%20want%20to%20book%20an%20event.">BOOK ON WHATSAPP</a>
+</div>
+</section>
+
+<section id="contact">
+<div class="container">
+<div class="heading"><div class="tag">GET IN TOUCH</div><h2>Contact Us</h2></div>
+<div class="contact">
+<div class="contact-card">
+<h3>Kavitha Lighting & Decorations</h3>
+<p>📍 Bapatla, Andhra Pradesh, India</p>
+<p>📞 <a href="tel:+919553628096">+91 95536 28096</a></p>
+<p>💬 <a href="https://wa.me/919553628096">WhatsApp Booking</a></p>
+</div>
+<div class="contact-card">
+<h3>Ready to Book?</h3>
+<p>Share your event date, event type and location with us through WhatsApp.</p>
+<a class="btn" href="https://wa.me/919553628096?text=Hello%2C%20please%20share%20your%20event%20decoration%20details.">MESSAGE US</a>
+</div>
+</div>
+</div>
+</section>
+
+<footer>
+<strong>KAVITHA LIGHTING & DECORATIONS</strong>
+<p>Bapatla, Andhra Pradesh | 9553628096</p>
+<p>© <span id="year"></span> All Rights Reserved.</p>
+</footer>
+<a class="wa" href="https://wa.me/919553628096" target="_blank" rel="noopener">WhatsApp</a>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+document.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>document.querySelector('.links').classList.remove('show')));
+</script>
+</body>
+</html>
