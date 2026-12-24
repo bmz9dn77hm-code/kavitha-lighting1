@@ -2,204 +2,730 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Kavitha Lighting & Decorations - Wedding, stage, event decoration, lighting and sound system rental in Bapatla.">
-<title>Kavitha Lighting & Decorations | Bapatla</title>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
-<style>
-*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
-:root{--gold:#d6b36b;--bg:#090909;--panel:#171717}
-body{background:var(--bg);color:white;font-family:Poppins,sans-serif}
-a{text-decoration:none;color:inherit}
-.container{width:90%;max-width:1150px;margin:auto}
-header{position:sticky;top:0;background:#090909;z-index:10;border-bottom:1px solid #44351d}
-nav{height:76px;display:flex;align-items:center;justify-content:space-between}
-.logo{font:700 27px 'Cormorant Garamond';color:var(--gold)}
-.logo small{display:block;font:10px Poppins;letter-spacing:3px;color:white}
-.links{display:flex;gap:22px}
-.links a{font-size:13px}
-.links a:hover{color:var(--gold)}
-.menu{display:none;background:none;color:var(--gold);border:1px solid var(--gold);padding:7px 12px}
-.hero{min-height:620px;display:flex;align-items:center;background:linear-gradient(90deg,#000e,#0005),url('https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=1800&q=85') center/cover}
-.hero-content{padding:80px 0}
-.tag{color:var(--gold);font-size:12px;letter-spacing:4px}
-h1{font:700 clamp(48px,8vw,85px)/1.08 'Cormorant Garamond';margin:22px 0}
-.gold{color:var(--gold)}
-.hero p{max-width:580px;color:#ddd;margin-bottom:28px}
-.btn{display:inline-block;padding:13px 23px;background:var(--gold);color:#111;margin:5px;font-size:13px;font-weight:600;border:1px solid var(--gold)}
-.btn:hover{background:transparent;color:var(--gold)}
-.outline{background:transparent;color:var(--gold)}
-section{padding:80px 0}
-.heading{text-align:center;margin-bottom:40px}
-.heading h2{font:600 clamp(35px,5vw,50px) 'Cormorant Garamond';color:var(--gold)}
-.heading p{color:#aaa;margin-top:8px;font-size:14px}
-.intro{text-align:center;max-width:800px;margin:auto;color:#bbb}
-.dark{background:#101010}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.card{background:var(--panel);border:1px solid #39301e;overflow:hidden;transition:.3s}
-.card:hover{transform:translateY(-5px);border-color:var(--gold)}
-.card img{width:100%;height:220px;object-fit:cover;display:block}
-.card-info{padding:20px}
-.card h3{color:var(--gold);margin-bottom:8px}
-.card p{font-size:13px;color:#aaa}
-.sound{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
-.sound img{width:100%;height:380px;object-fit:cover}
-.sound h2{font:600 45px 'Cormorant Garamond';color:var(--gold);margin:12px 0}
-.sound p,.sound li{color:#bbb;font-size:14px;margin:12px 0}
-.sound ul{padding-left:20px}
-.gallery img{height:250px}
-.cta{text-align:center;background:linear-gradient(#000c,#000d),url('https://images.unsplash.com/photo-1507504031003-b417219a0fde?auto=format&fit=crop&w=1500&q=85') center/cover}
-.cta h2{font:600 48px 'Cormorant Garamond';color:var(--gold)}
-.cta p{margin:15px;color:#ddd}
-.contact{display:grid;grid-template-columns:1fr 1fr;gap:25px}
-.contact-card{padding:30px;background:var(--panel);border:1px solid #44351d}
-.contact-card h3{font:600 30px 'Cormorant Garamond';color:var(--gold)}
-.contact-card p{color:#bbb;margin:14px 0}
-.contact-card a:not(.btn){color:var(--gold)}
-footer{text-align:center;padding:30px;background:#050505;color:#aaa;font-size:12px}
-footer strong{color:var(--gold)}
-.wa{position:fixed;right:18px;bottom:20px;background:#20c968;color:white;padding:13px 18px;border-radius:30px;z-index:20;font-size:13px}
-@media(max-width:750px){
-.menu{display:block}
-.links{display:none;position:absolute;top:76px;left:0;width:100%;background:#080808;padding:25px;flex-direction:column;text-align:center}
-.links.show{display:flex}
-.grid{grid-template-columns:repeat(2,1fr)}
-.sound{grid-template-columns:1fr}
-.contact{grid-template-columns:1fr}
-}
-@media(max-width:500px){
-.grid{grid-template-columns:1fr}
-.hero{min-height:550px}
-.gallery img{height:230px}
-}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kavitha Lighting & Decorations - Wedding, Seemantham, Birthday, Reception and all event decorations in Andhra Pradesh and Telangana.">
+  <title>Kavitha Lighting & Decorations | Events & Celebrations</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+Telugu:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --gold: #d8ad60;
+      --gold-light: #f3d69b;
+      --black: #11100e;
+      --dark: #191714;
+      --white: #fffaf1;
+      --muted: #c5bcae;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: "DM Sans", "Noto Sans Telugu", sans-serif;
+      background: var(--black);
+      color: var(--white);
+      line-height: 1.7;
+    }
+
+    a { text-decoration: none; color: inherit; }
+
+    .telugu { font-family: "Noto Sans Telugu", sans-serif; }
+
+    .container {
+      width: min(1120px, 90%);
+      margin: auto;
+    }
+
+    header {
+      background: rgba(17,16,14,.96);
+      border-bottom: 1px solid rgba(216,173,96,.25);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .navbar {
+      min-height: 76px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .brand {
+      color: var(--gold-light);
+      font-size: 21px;
+      font-weight: 800;
+    }
+
+    .brand small {
+      display: block;
+      color: var(--muted);
+      font-size: 11px;
+      letter-spacing: 2px;
+    }
+
+    nav {
+      display: flex;
+      gap: 23px;
+      align-items: center;
+      font-size: 14px;
+    }
+
+    nav a:hover { color: var(--gold); }
+
+    .btn {
+      display: inline-block;
+      background: var(--gold);
+      color: #17130d;
+      padding: 12px 22px;
+      border-radius: 5px;
+      font-weight: 800;
+      border: 1px solid var(--gold);
+      cursor: pointer;
+      transition: .2s;
+      font-size: 14px;
+    }
+
+    .btn:hover {
+      background: var(--gold-light);
+      transform: translateY(-2px);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--gold-light);
+    }
+
+    .hero {
+      min-height: 620px;
+      display: flex;
+      align-items: center;
+      background:
+        linear-gradient(90deg, rgba(10,9,8,.92), rgba(10,9,8,.55)),
+        url("https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=2000&q=85")
+        center/cover;
+    }
+
+    .hero-content { max-width: 720px; padding: 90px 0; }
+
+    .eyebrow {
+      color: var(--gold-light);
+      letter-spacing: 3px;
+      font-size: 12px;
+      font-weight: 800;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      font-size: clamp(38px, 6vw, 68px);
+      line-height: 1.15;
+      margin: 18px 0;
+    }
+
+    h1 span, .gold { color: var(--gold-light); }
+
+    .hero p {
+      color: #eee4d6;
+      font-size: 17px;
+      max-width: 630px;
+      margin-bottom: 28px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    section { padding: 85px 0; }
+
+    .section-heading {
+      text-align: center;
+      margin-bottom: 42px;
+    }
+
+    .section-heading h2 {
+      font-size: clamp(29px, 4vw, 40px);
+      margin: 8px 0;
+    }
+
+    .section-heading p {
+      color: var(--muted);
+      max-width: 650px;
+      margin: auto;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .service-card {
+      background: var(--dark);
+      border: 1px solid rgba(216,173,96,.2);
+      border-radius: 10px;
+      padding: 27px;
+      transition: .25s;
+    }
+
+    .service-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--gold);
+    }
+
+    .service-icon { font-size: 34px; }
+
+    .service-card h3 {
+      color: var(--gold-light);
+      margin: 12px 0 5px;
+      font-size: 19px;
+    }
+
+    .service-card p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .sound-section {
+      background: #1b1813;
+    }
+
+    .sound-layout {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 45px;
+      align-items: center;
+    }
+
+    .sound-layout img {
+      width: 100%;
+      height: 390px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    .sound-layout h2 {
+      font-size: 36px;
+      margin: 10px 0;
+    }
+
+    .sound-layout p {
+      color: var(--muted);
+      margin-bottom: 20px;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .gallery-item {
+      position: relative;
+      height: 260px;
+      overflow: hidden;
+      border-radius: 9px;
+      background: var(--dark);
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform .4s;
+    }
+
+    .gallery-item:hover img { transform: scale(1.08); }
+
+    .gallery-caption {
+      position: absolute;
+      bottom: 0;
+      width: 100%;
+      padding: 30px 15px 14px;
+      background: linear-gradient(transparent, rgba(0,0,0,.9));
+      font-weight: 700;
+      color: white;
+    }
+
+    .booking-section { background: #1b1813; }
+
+    .booking-layout {
+      display: grid;
+      grid-template-columns: .8fr 1.2fr;
+      gap: 35px;
+      align-items: start;
+    }
+
+    .booking-info h2 {
+      font-size: 35px;
+      margin: 10px 0;
+    }
+
+    .booking-info p {
+      color: var(--muted);
+      margin-bottom: 20px;
+    }
+
+    .contact-line {
+      padding: 12px 0;
+      border-bottom: 1px solid rgba(255,255,255,.1);
+    }
+
+    .booking-form {
+      background: #242019;
+      padding: 30px;
+      border: 1px solid rgba(216,173,96,.25);
+      border-radius: 10px;
+    }
+
+    .booking-form h3 {
+      color: var(--gold-light);
+      margin-bottom: 20px;
+      font-size: 24px;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 15px;
+    }
+
+    .field { margin-bottom: 15px; }
+
+    .field.full { grid-column: 1 / -1; }
+
+    label {
+      display: block;
+      font-size: 13px;
+      margin-bottom: 6px;
+      color: #e7d7bd;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 13px;
+      background: #14120f;
+      color: white;
+      border: 1px solid #514735;
+      border-radius: 5px;
+      font: inherit;
+      outline: none;
+    }
+
+    input:focus, select:focus, textarea:focus {
+      border-color: var(--gold);
+    }
+
+    textarea { min-height: 100px; resize: vertical; }
+
+    .booking-form .btn { width: 100%; }
+
+    .booking-options {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 20px;
+    }
+
+    .booking-options .btn { text-align: center; }
+
+    .area-section { text-align: center; }
+
+    .area-section p {
+      color: var(--muted);
+      margin-top: 10px;
+    }
+
+    footer {
+      padding: 30px 0;
+      text-align: center;
+      border-top: 1px solid rgba(216,173,96,.2);
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .floating-whatsapp {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      z-index: 200;
+      background: #25d366;
+      color: white;
+      padding: 13px 18px;
+      border-radius: 40px;
+      font-weight: 800;
+      box-shadow: 0 5px 20px #0008;
+    }
+
+    @media(max-width: 800px) {
+      .navbar { flex-direction: column; padding: 15px 0; }
+      nav { flex-wrap: wrap; justify-content: center; gap: 13px; }
+      .services-grid, .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+      .sound-layout, .booking-layout { grid-template-columns: 1fr; }
+      .hero { min-height: 540px; }
+    }
+
+    @media(max-width: 520px) {
+      .services-grid, .gallery-grid, .form-grid { grid-template-columns: 1fr; }
+      .gallery-item { height: 240px; }
+      .hero p { font-size: 15px; }
+      section { padding: 65px 0; }
+      .booking-form { padding: 20px; }
+    }
+  </style>
 </head>
+
 <body>
+
 <header>
-<nav class="container">
-<a href="#home" class="logo">KAVITHA<small>LIGHTING & DECORATIONS</small></a>
-<button class="menu" onclick="document.querySelector('.links').classList.toggle('show')">☰</button>
-<div class="links">
-<a href="#home">Home</a><a href="#services">Services</a><a href="#sound">Sound System</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
-</div>
-</nav>
+  <div class="container navbar">
+    <a class="brand" href="#home">
+      KAVITHA
+      <small>LIGHTING & DECORATIONS</small>
+    </a>
+
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#booking">Booking</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
 </header>
 
-<section class="hero" id="home">
-<div class="container hero-content">
-<div class="tag">BAPATLA • ANDHRA PRADESH</div>
-<h1>Make Every<br><span class="gold">Celebration</span><br>Beautiful.</h1>
-<p>We make your special occasions unforgettable with beautiful decorations, attractive lighting and powerful sound systems.</p>
-<a class="btn" href="#services">EXPLORE SERVICES</a>
-<a class="btn outline" href="https://wa.me/919553628096?text=Hello%2C%20I%20want%20event%20booking%20details.">BOOK NOW</a>
-</div>
-</section>
+<main>
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="hero-content">
+        <div class="eyebrow">MAKE EVERY CELEBRATION SPECIAL</div>
+        <h1>
+          Beautiful Moments.<br>
+          <span>Beautiful Decorations.</span>
+        </h1>
+        <p class="telugu">
+          మీ జీవితంలోని ప్రతి వేడుకను అందంగా, గుర్తుండిపోయేలా
+          అలంకరిస్తాము! పెళ్లిళ్లు, శ్రీమంతాలు, పుట్టినరోజులు,
+          నిశ్చితార్థాలు మరియు అన్ని శుభకార్యాలకు
+          నాణ్యమైన డెకరేషన్ సేవలు.
+        </p>
 
-<section>
-<div class="container intro">
-<div class="tag">WELCOME TO KAVITHA</div>
-<div class="heading"><h2>Creating Beautiful Memories</h2></div>
-<p>Complete event decoration, lighting and sound system rental services in Bapatla and surrounding areas. We help make every celebration special.</p>
-</div>
-</section>
+        <div class="hero-actions">
+          <a href="#booking" class="btn">Book Your Event</a>
+          <a href="tel:9553628096" class="btn btn-outline">Call Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
 
-<section class="dark" id="services">
-<div class="container">
-<div class="heading"><div class="tag">WHAT WE OFFER</div><h2>Our Event Services</h2><p>One destination for all your celebrations.</p></div>
-<div class="grid">
-<div class="card"><img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=700&q=80" alt="Wedding decoration"><div class="card-info"><h3>Wedding Decorations</h3><p>Beautiful wedding stages, floral arrangements and lighting.</p></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=700&q=80" alt="Engagement"><div class="card-info"><h3>Engagement & Reception</h3><p>Elegant backdrops and attractive couple stages.</p></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=700&q=80" alt="Birthday"><div class="card-info"><h3>Birthday Parties</h3><p>Balloon decoration and colorful birthday stages.</p></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=700&q=80" alt="Baby shower"><div class="card-info"><h3>Seemantham</h3><p>Traditional baby shower and family function decoration.</p></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=700&q=80" alt="Lighting"><div class="card-info"><h3>Stage & Lighting</h3><p>LED lighting, decorative lights and stage arrangements.</p></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=700&q=80" alt="Events"><div class="card-info"><h3>All Other Events</h3><p>Anniversaries, housewarming and cultural functions.</p></div></div>
-</div>
-</div>
-</section>
+  <section id="services">
+    <div class="container">
+      <div class="section-heading">
+        <div class="eyebrow">WHAT WE DO</div>
+        <h2>Our <span class="gold">Services</span></h2>
+        <p class="telugu">మీ ప్రతి వేడుకకు అందమైన అలంకరణలు మరియు ప్రత్యేక ఏర్పాట్లు.</p>
+      </div>
 
-<section id="sound">
-<div class="container sound">
-<img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=1000&q=85" alt="DJ sound system">
-<div>
-<div class="tag">SOUND & ENTERTAINMENT</div>
-<h2>Sound Systems & DJ</h2>
-<p>Make your celebration energetic with our sound system rental services. Contact us for equipment availability and event requirements.</p>
-<ul>
-<li>Professional speaker systems</li>
-<li>DJ sound arrangements</li>
-<li>Microphones and audio equipment</li>
-<li>Stage and party lighting</li>
-<li>Sound for functions and celebrations</li>
-</ul>
-<a class="btn" href="https://wa.me/919553628096?text=Hello%2C%20I%20need%20sound%20system%20rental.">SOUND SYSTEM ENQUIRY</a>
-</div>
-</div>
-</section>
+      <div class="services-grid">
+        <article class="service-card">
+          <div class="service-icon">💍</div>
+          <h3>Wedding Decorations</h3>
+          <p class="telugu">పెళ్లి వేదిక అలంకరణలు, పూల అలంకరణలు మరియు ప్రత్యేక స్టేజ్ డిజైన్లు.</p>
+        </article>
 
-<section class="dark gallery" id="gallery">
-<div class="container">
-<div class="heading"><div class="tag">OUR INSPIRATION</div><h2>Decoration Gallery</h2><p>Ideas for your special occasions.</p></div>
-<div class="grid">
-<img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=700&q=80" alt="Wedding stage">
-<img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=700&q=80" alt="Wedding decoration">
-<img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=700&q=80" alt="Event lighting">
-<img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=700&q=80" alt="Birthday party">
-<img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=700&q=80" alt="DJ event">
-<img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=700&q=80" alt="Celebration">
-</div>
-<p style="text-align:center;color:#aaa;font-size:12px;margin-top:18px">Sample inspiration photos. Replace with your own event photographs.</p>
-</div>
-</section>
+        <article class="service-card">
+          <div class="service-icon">🌸</div>
+          <h3>Seemantham</h3>
+          <p class="telugu">శ్రీమంతం వేడుకలకు అందమైన పూలు, సంప్రదాయ స్టేజ్ డెకరేషన్.</p>
+        </article>
 
-<section>
-<div class="container">
-<div class="heading"><div class="tag">WHY CHOOSE US</div><h2>Our Promise</h2></div>
-<div class="grid">
-<div class="card card-info"><h3>✦ Creative Designs</h3><p>Beautiful decoration ideas.</p></div>
-<div class="card card-info"><h3>♛ Premium Look</h3><p>Elegant lighting and stage design.</p></div>
-<div class="card card-info"><h3>♫ Sound Systems</h3><p>Sound equipment rental.</p></div>
-</div>
-</div>
-</section>
+        <article class="service-card">
+          <div class="service-icon">💐</div>
+          <h3>Engagement & Reception</h3>
+          <p class="telugu">నిశ్చితార్థం మరియు రిసెప్షన్ వేడుకలకు ప్రత్యేక అలంకరణలు.</p>
+        </article>
 
-<section class="cta">
-<div class="container">
-<div class="tag">LET'S CELEBRATE TOGETHER</div>
-<h2>Your Event, Our Creativity.</h2>
-<p>Tell us about your event. We are ready to help.</p>
-<a class="btn" href="https://wa.me/919553628096?text=Hello%2C%20I%20want%20to%20book%20an%20event.">BOOK ON WHATSAPP</a>
-</div>
-</section>
+        <article class="service-card">
+          <div class="service-icon">🎂</div>
+          <h3>Birthday Decorations</h3>
+          <p class="telugu">పుట్టినరోజులు, వార్షికోత్సవాలు మరియు సర్ప్రైజ్ పార్టీ అలంకరణలు.</p>
+        </article>
 
-<section id="contact">
-<div class="container">
-<div class="heading"><div class="tag">GET IN TOUCH</div><h2>Contact Us</h2></div>
-<div class="contact">
-<div class="contact-card">
-<h3>Kavitha Lighting & Decorations</h3>
-<p>📍 Bapatla, Andhra Pradesh, India</p>
-<p>📞 <a href="tel:+919553628096">+91 95536 28096</a></p>
-<p>💬 <a href="https://wa.me/919553628096">WhatsApp Booking</a></p>
-</div>
-<div class="contact-card">
-<h3>Ready to Book?</h3>
-<p>Share your event date, event type and location with us through WhatsApp.</p>
-<a class="btn" href="https://wa.me/919553628096?text=Hello%2C%20please%20share%20your%20event%20decoration%20details.">MESSAGE US</a>
-</div>
-</div>
-</div>
-</section>
+        <article class="service-card">
+          <div class="service-icon">🏠</div>
+          <h3>All Traditional Functions</h3>
+          <p class="telugu">గృహప్రవేశం, నామకరణం, దేవాలయ వేడుకలు మరియు ఇతర శుభకార్యాలు.</p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon">✨</div>
+          <h3>Lighting Decorations</h3>
+          <p class="telugu">LED లైటింగ్, స్టేజ్ లైటింగ్, ఎంట్రన్స్ మరియు అవుట్‌డోర్ డెకరేషన్.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sound-section">
+    <div class="container sound-layout">
+      <img
+        src="https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&fit=crop&w=1000&q=85"
+        alt="Professional event sound and lighting setup"
+        loading="lazy"
+      >
+
+      <div>
+        <div class="eyebrow">SOUND & EVENT SETUP</div>
+        <h2>Sound System <span class="gold">Rental</span></h2>
+        <p class="telugu">
+          పెళ్లిళ్లు, ఫంక్షన్లు, సభలు మరియు ఇతర కార్యక్రమాలకు
+          సౌండ్ సిస్టమ్ మరియు లైటింగ్ ఏర్పాట్లు.
+        </p>
+        <p>Contact us to discuss your event requirements and rental availability.</p>
+        <a href="#booking" class="btn">Enquire Now</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <div class="container">
+      <div class="section-heading">
+        <div class="eyebrow">OUR WORK & INSPIRATION</div>
+        <h2>Event <span class="gold">Gallery</span></h2>
+        <p>Explore sample decoration ideas for your special celebrations.</p>
+        <p class="telugu">మీ వేడుక కోసం కొన్ని నమూనా అలంకరణ ఫోటోలు.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=85" alt="Wedding decoration" loading="lazy">
+          <div class="gallery-caption">Wedding Decorations</div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=900&q=85" alt="Wedding reception decor" loading="lazy">
+          <div class="gallery-caption">Reception Stage</div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=900&q=85" alt="Floral event decoration" loading="lazy">
+          <div class="gallery-caption">Floral Decorations</div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=900&q=85" alt="Birthday party decorations" loading="lazy">
+          <div class="gallery-caption">Birthday Celebrations</div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1507504031003-b417219a0fde?auto=format&fit=crop&w=900&q=85" alt="Event lighting" loading="lazy">
+          <div class="gallery-caption">Event Lighting</div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&fit=crop&w=900&q=85" alt="Sound and event setup" loading="lazy">
+          <div class="gallery-caption">Sound & Stage Setup</div>
+        </div>
+      </div>
+
+      <p style="text-align:center;color:#bdb3a4;margin-top:20px;font-size:13px;">
+        Note: These are sample inspiration photos, not verified photos of our completed events.
+      </p>
+    </div>
+  </section>
+
+  <section class="booking-section" id="booking">
+    <div class="container booking-layout">
+      <div class="booking-info">
+        <div class="eyebrow">LET'S PLAN YOUR EVENT</div>
+        <h2>Book Your <span class="gold">Celebration</span></h2>
+        <p class="telugu">
+          మీ కార్యక్రమానికి సంబంధించిన వివరాలను పంపండి.
+          మేము మిమ్మల్ని సంప్రదిస్తాము.
+        </p>
+
+        <div class="contact-line">📍 Service area: Bapatla and other locations in Andhra Pradesh & Telangana (subject to availability)</div>
+        <div class="contact-line">📞 Phone: 9553628096</div>
+        <div class="contact-line">💬 WhatsApp Booking Available</div>
+
+        <div class="booking-options">
+          <a class="btn" href="tel:9553628096">Call for Booking</a>
+          <a class="btn btn-outline" href="https://wa.me/919553628096" target="_blank" rel="noopener">WhatsApp Us</a>
+        </div>
+      </div>
+
+      <form class="booking-form" id="bookingForm">
+        <h3>Booking Enquiry Form</h3>
+
+        <div class="form-grid">
+          <div class="field">
+            <label for="name">Your Name / మీ పేరు *</label>
+            <input id="name" name="name" type="text" placeholder="Enter your name" required>
+          </div>
+
+          <div class="field">
+            <label for="phone">Mobile Number / మొబైల్ నంబర్ *</label>
+            <input id="phone" name="phone" type="tel" placeholder="Your mobile number" pattern="[0-9]{10}" maxlength="10" required>
+          </div>
+
+          <div class="field">
+            <label for="event">Event Type / కార్యక్రమం *</label>
+            <select id="event" name="event" required>
+              <option value="">Select event</option>
+              <option>Wedding / పెళ్లి</option>
+              <option>Seemantham / శ్రీమంతం</option>
+              <option>Engagement / నిశ్చితార్థం</option>
+              <option>Reception / రిసెప్షన్</option>
+              <option>Birthday / పుట్టినరోజు</option>
+              <option>Housewarming / గృహప్రవేశం</option>
+              <option>Naming Ceremony / నామకరణం</option>
+              <option>Anniversary / పెళ్లిరోజు</option>
+              <option>Temple Function / దేవాలయ వేడుక</option>
+              <option>Other Function / ఇతర కార్యక్రమం</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="date">Event Date / తేదీ *</label>
+            <input id="date" name="date" type="date" required>
+          </div>
+
+          <div class="field">
+            <label for="venue">Event Location / వేదిక *</label>
+            <input id="venue" name="venue" type="text" placeholder="Village, town or venue" required>
+          </div>
+
+          <div class="field">
+            <label for="guests">Expected Guests / అతిథులు</label>
+            <input id="guests" name="guests" type="number" min="1" placeholder="Approx. guests">
+          </div>
+
+          <div class="field full">
+            <label for="service">Required Services / కావలసిన సేవలు *</label>
+            <select id="service" name="service" required>
+              <option value="">Select service</option>
+              <option>Stage Decoration</option>
+              <option>Flower Decoration</option>
+              <option>Lighting Decoration</option>
+              <option>Sound System Rental</option>
+              <option>Complete Event Decoration</option>
+              <option>Multiple Services</option>
+              <option>Other</option>
+            </select>
+          </div>
+
+          <div class="field full">
+            <label for="budget">Approximate Budget / బడ్జెట్</label>
+            <select id="budget" name="budget">
+              <option value="">Select your budget</option>
+              <option>Below ₹10,000</option>
+              <option>₹10,000 – ₹25,000</option>
+              <option>₹25,000 – ₹50,000</option>
+              <option>₹50,000 – ₹1,00,000</option>
+              <option>Above ₹1,00,000</option>
+              <option>Need a quotation</option>
+            </select>
+          </div>
+
+          <div class="field full">
+            <label for="message">Additional Requirements / ఇతర వివరాలు</label>
+            <textarea id="message" name="message" placeholder="Tell us about your decoration ideas..."></textarea>
+          </div>
+        </div>
+
+        <button class="btn" type="submit">Send Booking Enquiry on WhatsApp</button>
+        <p style="font-size:12px;color:#bdb3a4;margin-top:12px;">
+          This form sends an enquiry to WhatsApp. Your booking is confirmed only after our team contacts you and confirms availability.
+        </p>
+      </form>
+    </div>
+  </section>
+
+  <section class="area-section" id="contact">
+    <div class="container">
+      <div class="eyebrow">CONTACT US</div>
+      <h2>Let's Make Your Event <span class="gold">Memorable</span></h2>
+      <p class="telugu">మీ వేడుకను అందంగా మార్చడానికి మమ్మల్ని సంప్రదించండి.</p>
+      <p>📍 Bapatla, Andhra Pradesh</p>
+      <p>📞 9553628096</p>
+      <p style="margin-top:22px;">
+        <a class="btn" href="tel:9553628096">Call Now</a>
+        <a class="btn btn-outline" href="https://wa.me/919553628096" target="_blank" rel="noopener">WhatsApp</a>
+      </p>
+    </div>
+  </section>
+</main>
 
 <footer>
-<strong>KAVITHA LIGHTING & DECORATIONS</strong>
-<p>Bapatla, Andhra Pradesh | 9553628096</p>
-<p>© <span id="year"></span> All Rights Reserved.</p>
+  <div class="container">
+    <p>© <span id="year"></span> Kavitha Lighting & Decorations. All Rights Reserved.</p>
+    <p class="telugu">మీ వేడుక - మా బాధ్యత - అందమైన జ్ఞాపకాలు!</p>
+  </div>
 </footer>
-<a class="wa" href="https://wa.me/919553628096" target="_blank" rel="noopener">WhatsApp</a>
+
+<a class="floating-whatsapp"
+   href="https://wa.me/919553628096"
+   target="_blank"
+   rel="noopener"
+   aria-label="Chat with us on WhatsApp">
+  WhatsApp
+</a>
+
 <script>
-document.getElementById('year').textContent=new Date().getFullYear();
-document.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>document.querySelector('.links').classList.remove('show')));
+  const bookingForm = document.getElementById("bookingForm");
+  const eventDate = document.getElementById("date");
+
+  // Prevent selecting a date in the past.
+  const today = new Date();
+  const localToday = new Date(
+    today.getTime() - today.getTimezoneOffset() * 60000
+  ).toISOString().split("T")[0];
+
+  eventDate.min = localToday;
+  document.getElementById("year").textContent = new Date().getFullYear();
+
+  bookingForm.addEventListener("submit", function (e) {
+    e.preventDefault();
+
+    if (!bookingForm.reportValidity()) return;
+
+    const data = new FormData(bookingForm);
+
+    const message =
+`*NEW BOOKING ENQUIRY*
+*Kavitha Lighting & Decorations*
+
+Name: ${data.get("name")}
+Customer Mobile: ${data.get("phone")}
+Event: ${data.get("event")}
+Event Date: ${data.get("date")}
+Venue: ${data.get("venue")}
+Expected Guests: ${data.get("guests") || "Not specified"}
+Required Services: ${data.get("service")}
+Budget: ${data.get("budget") || "Not specified"}
+
+Additional Requirements:
+${data.get("message") || "None"}
+
+Please contact me regarding availability and quotation.`;
+
+    const whatsappURL =
+      "https://wa.me/919553628096?text=" + encodeURIComponent(message);
+
+    window.open(whatsappURL, "_blank", "noopener");
+  });
 </script>
+
 </body>
 </html>
